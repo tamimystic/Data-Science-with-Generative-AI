@@ -1,5 +1,0 @@
-pandas
-scipy
-flask
-
-# executing this using   pip install -r <this_file_name>.txt

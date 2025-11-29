@@ -1,5 +1,0 @@
-hello
-hi
-how are you?
-i am fine
-advance data write
