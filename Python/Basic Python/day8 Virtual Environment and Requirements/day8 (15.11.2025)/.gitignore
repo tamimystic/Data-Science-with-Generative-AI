@@ -1,0 +1,23 @@
+# ENV Ignore
+venv/
+env/
+.demove/
+demove/
+*/Lib/
+*/Scripts/
+
+# Python ignore
+__pycache__/
+*.pyc
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Logs
+logs/
+logging/
+
+# Secrets
+.env

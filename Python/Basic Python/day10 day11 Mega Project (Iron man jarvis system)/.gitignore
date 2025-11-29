@@ -1,0 +1,27 @@
+# Ignore all Python virtual environments everywhere
+**/venv/
+**/env/
+**/Lib/
+**/Scripts/
+**/pyvenv.cfg
+
+# Ignore python binary garbage
+__pycache__/
+*.pyc
+
+# Ignore logs
+logs/
+**/logs/
+logging/
+**/logging/
+
+# Ignore OS/Junk
+.DS_Store
+Thumbs.db
+
+# Ignore IDE
+.vscode/
+.idea/
+
+# Ignore secrets
+.env
