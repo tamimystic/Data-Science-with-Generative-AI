@@ -1,0 +1,4 @@
+1. Writing and Executing python code in .txt file
+2. Creating command line utility in Python
+3. Regular expression -> Regex in Python
+4. Solve day to day problem using Python

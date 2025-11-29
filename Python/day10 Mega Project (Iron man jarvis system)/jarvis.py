@@ -1,149 +1,221 @@
 import speech_recognition as sr
 import pyttsx3
 import logging
-import os
 import datetime
-import wikipedia
-import webbrowser
-import random
 import subprocess
+import webbrowser
 import pywhatkit
+import os
+import google.generativeai as genai
+import time
+import re
 
-# Logging configuration
-LOG_DIR = "logs"
-LOG_FILE_NAME = "application.log"
+from selenium import webdriver
+from selenium.webdriver.common.by import By
+from selenium.webdriver.chrome.service import Service
+from selenium.webdriver.chrome.options import Options
 
-os.makedirs(LOG_DIR, exist_ok=True)
-log_path = os.path.join(LOG_DIR, LOG_FILE_NAME)
+# =================== LOAD ENV ===================
+from dotenv import load_dotenv
+load_dotenv()
 
+GEMINI_KEY = os.getenv("GEMINI_KEY")
+WHATSAPP_PROFILE_DIR = os.getenv("WHATSAPP_PROFILE_DIR")
+WHATSAPP_PROFILE_NAME = os.getenv("WHATSAPP_PROFILE_NAME")
+CHROME_DRIVER_PATH = os.getenv("CHROME_DRIVER_PATH")
+VOICE_NAME = os.getenv("VOICE_NAME", "David")
+
+# =================== LOGGING ===================
+os.makedirs("logging", exist_ok=True)
 logging.basicConfig(
-    filename=log_path,
-    format=" [ %(asctime)s ] %(name)s - %(levelname)s - %(message)s",
+    filename="logging/information.log",
+    format="[%(asctime)s] %(levelname)s - %(message)s",
     level=logging.INFO
 )
 
-
-# Activating Voice
+# =================== SPEECH ENGINE ===================
 engine = pyttsx3.init("sapi5")
-engine.setProperty('rate', 190)
+engine.setProperty("rate", 150)
 voices = engine.getProperty("voices")
-
-# Set voice to Microsoft David (male)
 for v in voices:
-    if "David" in v.name:
-        engine.setProperty('voice', v.id)
+    if VOICE_NAME.lower() in v.name.lower():
+        engine.setProperty("voice", v.id)
         break
 
-
-def speak(text):
+def speek(text):
     engine.say(text)
     engine.runAndWait()
 
-
-def takeCommand():
-    """Recognize voice command"""
+# =================== VOICE INPUT ===================
+def gettingVoice():
     r = sr.Recognizer()
     with sr.Microphone() as source:
         print("Listening...")
-        r.pause_threshold = 1
+        r.pause_threshold = 1.0
         audio = r.listen(source)
 
     try:
-        print("Recognizing...")
-        query = r.recognize_google(audio, language='en-in')
-        print(f"User said: {query}\n")
-    except Exception as e:
-        logging.info(e)
-        print("Say that again please...")
+        text = r.recognize_google(audio, language='en-in')
+        print(f"You said: {text}")
+        return text
+    except:
+        speek("I did not understand")
         return "none"
 
-    return query
+# =================== AI ===================
+def gemini_model(user_input):
+    genai.configure(api_key=GEMINI_KEY)
+    model = genai.GenerativeModel("gemini-2.5-flash")
+
+    system_instruction = (
+        "Your name is Tamimystic. "
+        "Your creator and boss is Tamim. "
+        "Always answer briefly, clearly, and in 1–2 lines maximum."
+    )
+
+    prompt = f"{system_instruction}\nUser: {user_input}\nTamimystic:"
+
+    response = model.generate_content(prompt)
+    text = response.text.strip()
+
+    if len(text.split()) > 25:
+        text = "Here’s a short answer: " + " ".join(text.split()[:20]) + "..."
+
+    return text
 
 
-def greeting():
-    hour = datetime.datetime.now().hour
+# =================== GLOBALS ===================
+whatsapp_driver = None
+unread_list = []
 
-    if 0 <= hour < 12:
-        speak("Good Morning sir! How are you doing?")
-    elif 12 <= hour < 18:
-        speak("Good Afternoon sir! How are you doing?")
-    else:
-        speak("Good Evening sir! How are you doing?")
+# =================== OPEN WHATSAPP ===================
+def open_whatsapp():
+    global whatsapp_driver
+    try:
+        chrome_options = Options()
+        chrome_options.add_argument(f"user-data-dir={WHATSAPP_PROFILE_DIR}")
+        chrome_options.add_argument(f"profile-directory={WHATSAPP_PROFILE_NAME}")
+        chrome_options.add_argument("--disable-gpu")
+        chrome_options.add_argument("--no-sandbox")
 
+        service = Service(CHROME_DRIVER_PATH)
+        whatsapp_driver = webdriver.Chrome(service=service, options=chrome_options)
+        whatsapp_driver.get("https://web.whatsapp.com")
 
-def play_music():
-    music_dir = r"C:\Inception BD\Data-Science-with-Generative-AI\Python\day 10 Mega Project (Iron man jarvis system)\Music"
+        speek("Opening WhatsApp, please wait.")
+        time.sleep(8)
+        return True
+    except Exception as e:
+        print("Error:", e)
+        speek("Unable to open WhatsApp.")
+        return False
+
+# =================== CHECK UNREAD ===================
+def check_unread():
+    global unread_list, whatsapp_driver
+    unread_list = []
+
+    if whatsapp_driver is None:
+        if not open_whatsapp():
+            return "Cannot check WhatsApp now."
+
+    time.sleep(3)
 
     try:
-        songs = os.listdir(music_dir)
-        if songs:
-            random_song = random.choice(songs)
-            speak(f"Playing a random song sir: {random_song}")
-            os.startfile(os.path.join(music_dir, random_song))
-        else:
-            speak("No music files found in your music directory.")
-    except Exception:
-        speak("Sorry sir, I could not find your music folder.")
+        unread_badges = whatsapp_driver.find_elements(
+            By.XPATH, "//span[contains(@aria-label,'unread')]"
+        )
 
+        if len(unread_badges) == 0:
+            return "Sir, you have no unread messages."
 
-# Start
-greeting()
-speak("I am tamimystic. Please tell me how may I help you today?")
+        for badge in unread_badges:
+            try:
+                chat_row = badge.find_element(By.XPATH, "./ancestor::div[@role='row']")
+                sender = chat_row.find_element(By.XPATH, ".//span[@title]").get_attribute("title")
+                unread_list.append(sender)
+            except:
+                pass
+
+        unread_list = list(set(unread_list))
+        return f"Sir, you have unread messages from {len(unread_list)} chats."
+
+    except:
+        return "I cannot read WhatsApp messages right now."
+
+# =================== WHO SENT ===================
+def who_sent():
+    global unread_list
+    if len(unread_list) == 0:
+        return "Sir, please check unread messages first."
+
+    return "Unread messages sent by: " + ", ".join(unread_list)
+
+# =================== CLOSE WHATSAPP ===================
+def close_whatsapp():
+    global whatsapp_driver
+    if whatsapp_driver:
+        whatsapp_driver.quit()
+        whatsapp_driver = None
+        return "WhatsApp closed."
+    return "WhatsApp is not open."
+
+# =================== WELCOME ===================
+def wellcome():
+    hour = datetime.datetime.now().hour
+    if 5 <= hour < 12:
+        speek("Good morning sir.")
+    elif 12 <= hour < 17:
+        speek("Good afternoon sir.")
+    elif 17 <= hour < 21:
+        speek("Good evening sir.")
+    else:
+        speek("Hello sir.")
+
+# =================== MAIN LOOP ===================
+wellcome()
 
 while True:
-    querys = takeCommand()
-
-    if querys == "none":
+    voice = gettingVoice().lower()
+    if voice == "none":
         continue
 
-    querys = querys.lower()
-    print(querys)
+    # ------------ WhatsApp Commands (ONLY THESE 4) ------------
+    if "open whatsapp" in voice:
+        open_whatsapp()
 
-    if "your name" in querys:
-        speak("My name is Jarvis")
-        logging.info("User asked for assistant's name.")
+    elif "any message from whatsapp" in voice:
+        speek(check_unread())
 
-    elif "time" in querys:
-        strTime = datetime.datetime.now().strftime("%H:%M:%S")
-        speak(f"Sir the time is {strTime}")
+    elif "who sent" in voice:
+        speek(who_sent())
 
-    elif "open google" in querys:
-        speak("What should I search on Google?")
-        search = takeCommand().lower()
-        if search != "none":
-            webbrowser.open(f"https://www.google.com/search?q={search}")
-            speak(f"Searching Google for {search}")
-        else:
-            speak("Sorry sir, I could not understand the search keyword.")
+    elif "close whatsapp" in voice:
+        speek(close_whatsapp())
 
-    elif "open calculator" in querys:
-        speak("Opening calculator")
+    # ------------ Other Tools (UNCHANGED) ------------
+    elif "open calculator" in voice:
         subprocess.Popen("calc.exe")
+        speek("Opening calculator")
 
-    elif "wikipedia" in querys:
-        speak("Searching Wikipedia...")
-        querys = querys.replace("wikipedia", "")
+    elif "close calculator" in voice:
+        os.system("taskkill /f /im calc.exe")
+        speek("Closing calculator")
 
-        try:
-            results = wikipedia.summary(querys, sentences=2)
-            speak("According to Wikipedia")
-            speak(results)
-        except:
-            speak("Sorry sir, I could not find anything on Wikipedia.")
+    elif "open google" in voice:
+        speek("What should I search?")
+        s = gettingVoice().lower()
+        webbrowser.open(f"https://www.google.com/search?q={s}")
 
-    elif "play on youtube" in querys:
-        song = querys.replace("play on youtube", "").strip()
-        speak(f"Playing {song} on YouTube")
-        pywhatkit.playonyt(song)
+    elif "youtube" in voice:
+        v = voice.replace("play on youtube", "").strip()
+        pywhatkit.playonyt(v)
+        speek(f"Playing {v}")
 
-    elif "music" in querys:
-        speak("Ok sir, playing music")
-        play_music()
+    elif "exit" in voice:
+        speek("Ok sir, exiting.")
+        break
 
-    elif "exit" in querys:
-        speak("Thank you for your time sir. Have a great day ahead!")
-        logging.info("User exited the program.")
-        exit()
-
+    # ------------ AI Response ------------
     else:
-        speak("I can not understand.")
+        speek(gemini_model(voice))

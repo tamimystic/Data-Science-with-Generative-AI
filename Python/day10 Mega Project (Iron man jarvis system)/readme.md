@@ -52,6 +52,16 @@ conda activate .\jarvis
 ```bash
 pip install -r requirements.txt
 ```
+4. ## For exe file conversion:
+```bash
+pip install pyinstaller
+```
+5. 
+```bash
+pyinstaller --onefile tamimystic.py
+or
+pyinstaller tamimystic.py
+```
 <br>
 
 👨‍💻 Author
