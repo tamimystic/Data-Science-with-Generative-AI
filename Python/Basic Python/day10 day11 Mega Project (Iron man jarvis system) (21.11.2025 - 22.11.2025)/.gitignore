@@ -25,3 +25,6 @@ Thumbs.db
 
 # Ignore secrets
 .env
+
+# Ignore Virtual Environment (jarvis)
+jarvis/
