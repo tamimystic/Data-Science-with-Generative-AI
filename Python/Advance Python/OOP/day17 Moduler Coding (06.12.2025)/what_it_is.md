@@ -1,0 +1,1 @@
+Modular programming is the process of subdividing a computer program into separate sub-programs. A module is a separate software component.
