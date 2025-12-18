@@ -5,7 +5,6 @@ import os
 
 load_dotenv()
 
-# Configure page settings
 st.set_page_config(page_title="NLP Project UI",page_icon="🤖", layout="wide")
 
 class NLPModel:
@@ -128,7 +127,7 @@ def main():
 
         elif features=="Summerize Text":
             st.info("Text Summerization")
-            user_text=st.text_area("Enter your text")
+            user_text=st.text_area("Enter your text",)
             if st.button("Text Summerize"):
                 if user_text:
                     with st.spinner("Summerizing..."):
