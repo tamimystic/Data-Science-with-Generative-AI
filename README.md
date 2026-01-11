@@ -2,6 +2,8 @@
 Learn GenAI with with Data Science 
 
 
+## Repository Structure
+```
 DATA-SCIENCE-WITH-GENERATIVE-AI/
 │
 ├── Assignment/
@@ -49,5 +51,6 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │
 ├── .gitignore
 ├── LICENSE
-└── README.md
+├── README.md
+└── requirements.txt
 
