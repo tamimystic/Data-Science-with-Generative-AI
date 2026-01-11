@@ -16,7 +16,8 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │   ├── Advance Python/
 │   │
 │   ├── API/
-│   │   └── day25 Flask (1.1.2026) (late-11.01.2026)/
+│   │   ├── day25 Flask (1.1.2026) (late-11.01.2026)/
+│   │   └── day26 FastAPI (03.01.2026) (late-12.01.2026)
 │   │
 │   ├── OOP/
 │   │   ├── day13 OOP Introduction (28.11.2025)/
