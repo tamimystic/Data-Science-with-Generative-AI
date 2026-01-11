@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Average Marks Calculator</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="page">
+    <div class="card">
+        <h1>Average Marks Calculator</h1>
+        <p class="subtitle">
+            Enter your subject marks and instantly calculate your average
+            and check whether you passed or failed.
+        </p>
+
+        <a href="{{ url_for('calculate') }}" class="btn">
+            Start Calculation
+        </a>
+    </div>
+</div>
+
+</body>
+</html>

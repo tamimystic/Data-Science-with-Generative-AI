@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #f4f6f8;
+}
+
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: #ffffff;
+    width: 420px;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.subtitle {
+    font-size: 15px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1e4fd7;
+}
+
+.link {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 14px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.result-box {
+    margin: 25px 0;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.result-box.pass {
+    background: #e7f7ee;
+    color: #0f5132;
+}
+
+.result-box.fail {
+    background: #fdeaea;
+    color: #842029;
+}
+
+.avg {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.status {
+    font-size: 22px;
+    font-weight: bold;
+}

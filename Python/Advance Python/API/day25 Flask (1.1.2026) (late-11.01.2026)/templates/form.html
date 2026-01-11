@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Enter Marks</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="page">
+    <div class="card">
+        <h1>Enter Your Marks</h1>
+
+        <form method="post" action="{{ url_for('calculate') }}">
+            <input type="number" name="maths" placeholder="Mathematics" required>
+            <input type="number" name="science" placeholder="Science" required>
+            <input type="number" name="history" placeholder="History" required>
+
+            <button type="submit" class="btn">Calculate Result</button>
+        </form>
+
+        <a href="{{ url_for('home') }}" class="link">← Back to Home</a>
+    </div>
+</div>
+
+</body>
+</html>

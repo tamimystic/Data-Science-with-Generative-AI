@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="page">
+    <div class="card">
+
+        <h1>Result Summary</h1>
+
+        <div class="result-box {{ 'pass' if result == 'PASS' else 'fail' }}">
+            <p class="avg">Average Marks: {{ average }}</p>
+            <p class="status">{{ result }}</p>
+        </div>
+
+        <a href="{{ url_for('home') }}" class="btn">Go to Home</a>
+
+    </div>
+</div>
+
+</body>
+</html>
