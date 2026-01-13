@@ -13,22 +13,25 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │       └── Assignment 3/
 │
 ├── Python/
+│   │
 │   ├── Advance Python/
-│   │
-│   ├── API/
-│   │   ├── day25 Flask (1.1.2026) (late-11.01.2026)/
-│   │   └── day26 FastAPI (03.01.2026) (late-12.01.2026)
-│   │
-│   ├── OOP/
-│   │   ├── day13 OOP Introduction (28.11.2025)/
-│   │   ├── day14 Class in OOP (30.11.2025)/
-│   │   ├── day15 Self and Encapsulation (04.12.2025)/
-│   │   ├── day16 Static, Aggregation and Inheritance (05.12.2025)/
-│   │   ├── day17 Moduler Coding (06.12.2025)/
-│   │   ├── day17 Polymorphism Abstraction (06.12.2025)/
-│   │   ├── day18 OOP Based Project (AI-Response) (11.12.2025)/
-│   │   ├── day19 Iterator and Generator (12.12.2025)/
-│   │   └── day20 Interface (UI) Creation using Python (13.12.2025)/
+│   │   │
+│   │   ├── API/
+│   │   │   ├── day25 Flask (1.1.2026) (late-11.01.2026)/
+│   │   │   └── day26 FastAPI (03.01.2026) (late-12.01.2026)/
+│   │   │
+│   │   ├── day27 Python Pandas for Data Science (05.01.2026) (late 13.01.2026)/
+│   │   │
+│   │   └── OOP/
+│   │      ├── day13 OOP Introduction (28.11.2025)/
+│   │      ├── day14 Class in OOP (30.11.2025)/
+│   │      ├── day15 Self and Encapsulation (04.12.2025)/
+│   │      ├── day16 Static, Aggregation and Inheritance (05.12.2025)/
+│   │      ├── day17 Moduler Coding (06.12.2025)/
+│   │      ├── day17 Polymorphism Abstraction (06.12.2025)/
+│   │      ├── day18 OOP Based Project (AI-Response) (11.12.2025)/
+│   │      ├── day19 Iterator and Generator (12.12.2025)/
+│   │      └── day20 Interface (UI) Creation using Python (13.12.2025)/
 │   │
 │   ├── Basic Python/
 │   │   ├── day1 (30.10.2025)/
