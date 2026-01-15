@@ -15,25 +15,26 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 ├── Python/
 │   │
 │   ├── Advance Python/
-│   │   │
-│   │   ├── API/
-│   │   │   ├── day25 Flask (1.1.2026) (late-11.01.2026)/
-│   │   │   └── day26 FastAPI (03.01.2026) (late-12.01.2026)/
-│   │   │
-│   │   ├── day27 Python Pandas for Data Science (05.01.2026) (late 13.01.2026)/
-│   │   ├── day28 Python Numpy for Data Science (09.01.2026) (late 15.01.2026)/
-│   │   │
-│   │   └── OOP/
-│   │      ├── day13 OOP Introduction (28.11.2025)/
-│   │      ├── day14 Class in OOP (30.11.2025)/
-│   │      ├── day15 Self and Encapsulation (04.12.2025)/
-│   │      ├── day16 Static, Aggregation and Inheritance (05.12.2025)/
-│   │      ├── day17 Moduler Coding (06.12.2025)/
-│   │      ├── day17 Polymorphism Abstraction (06.12.2025)/
-│   │      ├── day18 OOP Based Project (AI-Response) (11.12.2025)/
-│   │      ├── day19 Iterator and Generator (12.12.2025)/
-│   │      └── day20 Interface (UI) Creation using Python (13.12.2025)/
-│   │
+│   │      │
+│   │      ├── API/
+│   │      │   ├── day25 Flask (1.1.2026) (late-11.01.2026)/
+│   │      │   └── day26 FastAPI (03.01.2026) (late-12.01.2026)/
+│   │      │
+│   │      ├── day27 Python Pandas for Data Science (05.01.2026) (late 13.01.2026)/
+│   │      ├── day28 Python Numpy for Data Science (09.01.2026) (late 15.01.2026)/
+│   │      ├── day29 Data Visualization using (Overview) Matplotlib, Seaborn, Cufflinks, Plotly and Bokeh (10.01.2026) (late 15.01.2026)
+│   │      │
+│   │      └── OOP/
+│   │         ├── day13 OOP Introduction (28.11.2025)/
+│   │         ├── day14 Class in OOP (30.11.2025)/
+│   │         ├── day15 Self and Encapsulation (04.12.2025)/
+│   │         ├── day16 Static, Aggregation and Inheritance (05.12.2025)/
+│   │         ├── day17 Moduler Coding (06.12.2025)/
+│   │         ├── day17 Polymorphism Abstraction (06.12.2025)/
+│   │         ├── day18 OOP Based Project (AI-Response) (11.12.2025)/
+│   │         ├── day19 Iterator and Generator (12.12.2025)/
+│   │         └── day20 Interface (UI) Creation using Python (13.12.2025)/
+│   │   
 │   ├── Basic Python/
 │   │   ├── day1 (30.10.2025)/
 │   │   ├── day2 Conditional Statement (31.10.2025)/
@@ -47,12 +48,13 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │   │   ├── day10 day11 Mega Project (Iron man jarvis system) (21.11.2025 - 22.11.2025)/
 │   │   └── day12 Additional basic topic in python (27.11.2025)/
 │   │
-│   └── Database/
-│       ├── day23 NoSQL database (26.12.2025)/
-│       └── day24 MySQL database (28.12.2025)/
-│
-├── day21 Pypi Package (CICD part) (22.12.2025)/
-├── day22 Pypi Package (Make and Deploy) (25.12.2025)/
+│   ├── Database/
+│   │   ├── day23 NoSQL database (26.12.2025)/
+│   │   └── day24 MySQL database (28.12.2025)/
+│   │
+│   └──Pypi Package/
+│       ├── day21 Pypi Package (CICD part) (22.12.2025)/
+│       └── day22 Pypi Package (Make and Deploy) (25.12.2025)/
 │
 ├── .gitignore
 ├── LICENSE
