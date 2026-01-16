@@ -58,6 +58,10 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │       ├── day21 Pypi Package (CICD part) (22.12.2025)/
 │       └── day22 Pypi Package (Make and Deploy) (25.12.2025)/
 │
+├── Statistics/
+│       └── day 31 Statistics Introduction (15.01.2026)
+│
+│
 ├── .gitignore
 ├── LICENSE
 ├── README.md
