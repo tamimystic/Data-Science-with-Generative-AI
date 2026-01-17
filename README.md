@@ -24,7 +24,7 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │   │      │     │     
 │   │      │     ├── day27 Python Pandas for Data Science (05.01.2026) (late 13.01.2026)/
 │   │      │     ├── day28 Python Numpy for Data Science (09.01.2026) (late 15.01.2026)/
-│   │      │     └── day29 Data Visualization using (Overview) Matplotlib, Seaborn, Cufflinks, Plotly and Bokeh (10.01.2026) (late 15.01.2026)
+│   │      │     └── day29 Data Visualization using (Overview) Matplotlib, Seaborn, Cufflinks, Plotly and Bokeh (10.01.2026) (late 15.01.2026)/
 │   │      │
 │   │      └── OOP/
 │   │            ├── day13 OOP Introduction (28.11.2025)/
@@ -59,7 +59,8 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │       └── day22 Pypi Package (Make and Deploy) (25.12.2025)/
 │
 ├── Statistics/
-│       └── day 31 Statistics Introduction (15.01.2026)
+│       ├── day 31 Statistics Introduction (15.01.2026)/
+│       └── day 32 Measure Of Central Tendency, Dispersion, Percentiles And Quartiles (16.01.2026)/
 │
 │
 ├── .gitignore
