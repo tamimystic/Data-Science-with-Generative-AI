@@ -20,7 +20,7 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │   │      │      ├── day25 Flask (1.1.2026) (late-11.01.2026)/
 │   │      │      └── day26 FastAPI (03.01.2026) (late-12.01.2026)/
 │   │      │
-│   │      ├── Python Advance Library
+│   │      ├── Python Advance Library/
 │   │      │     │     
 │   │      │     ├── day27 Python Pandas for Data Science (05.01.2026) (late 13.01.2026)/
 │   │      │     ├── day28 Python Numpy for Data Science (09.01.2026) (late 15.01.2026)/
