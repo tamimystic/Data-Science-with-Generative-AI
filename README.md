@@ -13,8 +13,8 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │       └── Assignment 3/
 │
 ├── Mathematics for Data Science/
-│   ├── Mathematics for Data Science Part-1 (29.01.2026)/
-│   └── Mathematics for Data Science Part-2 (31.01.2026)/
+│   ├── day38 Mathematics for Data Science Part-1 (29.01.2026)/
+│   └── day39 Mathematics for Data Science Part-2 (31.01.2026)/
 │
 ├── Python/
 │   │
