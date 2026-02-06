@@ -68,7 +68,8 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 ├── Statistics/
 │       ├── day 31 Statistics Introduction (15.01.2026)/
 │       ├── day 32 Measure Of Central Tendency, Dispersion, Percentiles And Quartiles (16.01.2026)/
-│       └── day 33 Findings Outliers in Statistics (19.01.2026) late (02.02.2026)/
+│       ├── day 33 Findings Outliers in Statistics (19.01.2026) late (02.02.2026)/
+│       └── day 34 Different Plot, Distribution & Theorem in Statistics (23.01.2026) late (05.02.2026)/
 │
 │
 ├── .gitignore
