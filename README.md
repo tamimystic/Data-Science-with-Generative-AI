@@ -13,7 +13,8 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │       └── Assignment 3/
 │
 ├── EDA/
-│   └── day 40 EDA Overview and Univariate Analysis (05.02.2926)/
+│   ├── day 40 EDA Overview and Univariate Analysis (05.02.2926)/
+│   └── day 42 EDA Project (09.02.2026)/
 │
 ├── Mathematics for Data Science/
 │   ├── day 38 Mathematics for Data Science Part-1 (29.01.2026)/
