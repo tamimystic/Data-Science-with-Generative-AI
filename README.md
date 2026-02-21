@@ -17,7 +17,8 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │   └── day 42 EDA Project (09.02.2026)/
 │
 ├── Feature Engineering/
-│   └── day 43 What is Feature Engineering and Feature Scaling Techniques (19.02.2026)/
+│   ├── day 43 What is Feature Engineering and Feature Scaling Techniques (19.02.2026)/
+│   └── day 44 MinMaxScaling, Handling Categorical Data - Label Encoding and One Hot Encoding (20.02.2026)/
 │
 ├── Mathematics for Data Science/
 │   ├── day 38 Mathematics for Data Science Part-1 (29.01.2026)/
