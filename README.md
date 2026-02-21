@@ -14,6 +14,7 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │
 ├── EDA/
 │   ├── day 40 EDA Overview and Univariate Analysis (05.02.2926)/
+│   ├── day 41 Bivariate and Multivariate Analysis in EDA (07.02.2026)/
 │   └── day 42 EDA Project (09.02.2026)/
 │
 ├── Feature Engineering/
