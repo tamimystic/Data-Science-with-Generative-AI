@@ -7,6 +7,9 @@ Learn GenAI with with Data Science
 DATA-SCIENCE-WITH-GENERATIVE-AI/
 │
 ├── Assignment/
+│   ├── EDA Assignment/
+│   │   └── Assignment 6/
+│   │
 │   └── Python Assignment/
 │       ├── Assignment 1/
 │       ├── Assignment 2/
@@ -15,7 +18,8 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 ├── EDA/
 │   ├── day 40 EDA Overview and Univariate Analysis (05.02.2926)/
 │   ├── day 41 Bivariate and Multivariate Analysis in EDA (07.02.2026)/
-│   └── day 42 EDA Project (09.02.2026)/
+│   ├── day 42 EDA Project (09.02.2026)/
+│   └── day 46 EDA Project - (US Visa Prediction) (24.02.2026)/
 │
 ├── Feature Engineering/
 │   ├── day 43 What is Feature Engineering and Feature Scaling Techniques (19.02.2026)/
