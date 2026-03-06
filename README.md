@@ -24,8 +24,9 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 ├── Feature Engineering/
 │   ├── day 43 What is Feature Engineering and Feature Scaling Techniques (19.02.2026)/
 │   ├── day 44 MinMaxScaling, Handling Categorical Data - Label Encoding and One Hot Encoding (20.02.2026)/
-│   ├──day 45 Train Test Split and How to use Column Transformer in Sklearn (22.02.2026)/
-│   └──day 47 Machine Learning Pipelines (27.02.2026)/
+│   ├── day 45 Train Test Split and How to use Column Transformer in Sklearn (22.02.2026)/
+│   ├── day 47 Machine Learning Pipelines (27.02.2026)/
+│   └── day 48 Data Transformation Techniques (28.02.2026)/
 │
 ├── Mathematics for Data Science/
 │   ├── day 38 Mathematics for Data Science Part-1 (29.01.2026)/
