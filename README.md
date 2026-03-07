@@ -15,6 +15,9 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │       ├── Assignment 2/
 │       └── Assignment 3/
 │
+├── Data Analytics/
+│   └── day 50 Introduction To Data Analytics (AGREGATE, FILTER like basic tools in excel) (06.03.2026)/
+│
 ├── EDA/
 │   ├── day 40 EDA Overview and Univariate Analysis (05.02.2926)/
 │   ├── day 41 Bivariate and Multivariate Analysis in EDA (07.02.2026)/
@@ -26,7 +29,8 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │   ├── day 44 MinMaxScaling, Handling Categorical Data - Label Encoding and One Hot Encoding (20.02.2026)/
 │   ├── day 45 Train Test Split and How to use Column Transformer in Sklearn (22.02.2026)/
 │   ├── day 47 Machine Learning Pipelines (27.02.2026)/
-│   └── day 48 Data Transformation Techniques (28.02.2026)/
+│   ├── day 48 Data Transformation Techniques (28.02.2026)/
+│   └── day 49 Outlier Detection and Removal using the IQR Method (05.03.2026)/
 │
 ├── Mathematics for Data Science/
 │   ├── day 38 Mathematics for Data Science Part-1 (29.01.2026)/
