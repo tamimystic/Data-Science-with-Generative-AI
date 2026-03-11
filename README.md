@@ -7,6 +7,9 @@ Learn GenAI with with Data Science
 DATA-SCIENCE-WITH-GENERATIVE-AI/
 │
 ├── Assignment/
+│   ├── Data Analytics Assignment/
+│   │   └── Assignment 7/
+│   │ 
 │   ├── EDA Assignment/
 │   │   └── Assignment 6/
 │   │
