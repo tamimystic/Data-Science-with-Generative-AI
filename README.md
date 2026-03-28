@@ -23,9 +23,10 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │   │      ├── day 50 Introduction To Data Analytics (AGREGATE, FILTER like basic tools in excel) (06.03.2026)/
 │   │      ├── day 51 data cleaning, table desing, pivot summery, slicer and chart in excel (07.03.2026)/
 │   │      └── day 52 Create Dashboard data visualization (10.03.2026)/
-│   ├── day 53 Introduction to PowerBI (12.03.2026)/
-│   ├── day 54 DAX (Data Analysis Expressions) in PowerBI (13.03.2026)/
-│   └── day 55 PowerBI class 3 (14.03.2026)/
+│   ├── PowerBI/
+│   │      ├── day 53 Introduction to PowerBI (12.03.2026)/
+│   │      ├── day 54 DAX (Data Analysis Expressions) in PowerBI (13.03.2026)/
+│   │      └── day 55 PowerBI class 3 (14.03.2026)/
 │
 ├── EDA/
 │   ├── day 40 EDA Overview and Univariate Analysis (05.02.2926)/
