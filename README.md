@@ -27,6 +27,8 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │   │      ├── day 53 Introduction to PowerBI (12.03.2026)/
 │   │      ├── day 54 DAX (Data Analysis Expressions) in PowerBI (13.03.2026)/
 │   │      └── day 55 PowerBI class 3 (14.03.2026)/
+│   └── Tableau/
+│          └── day 56 Tableau (28.03.2026)/
 │
 ├── EDA/
 │   ├── day 40 EDA Overview and Univariate Analysis (05.02.2926)/
