@@ -42,7 +42,8 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │   ├── day 45 Train Test Split and How to use Column Transformer in Sklearn (22.02.2026)/
 │   ├── day 47 Machine Learning Pipelines (27.02.2026)/
 │   ├── day 48 Data Transformation Techniques (28.02.2026)/
-│   └── day 49 Outlier Detection and Removal using the IQR Method (05.03.2026)/
+│   ├── day 49 Outlier Detection and Removal using the IQR Method (05.03.2026)/
+│   └── day 57 Handling Missing Values (02.04.2026)/
 │
 ├── Mathematics for Data Science/
 │   ├── day 38 Mathematics for Data Science Part-1 (29.01.2026)/
