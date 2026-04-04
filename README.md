@@ -45,6 +45,9 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │   ├── day 49 Outlier Detection and Removal using the IQR Method (05.03.2026)/
 │   └── day 57 Handling Missing Values (02.04.2026)/
 │
+├── Machine Learning/
+│   └── day 58 Machine Learning Introduction (03.04.2026)/
+│
 ├── Mathematics for Data Science/
 │   ├── day 38 Mathematics for Data Science Part-1 (29.01.2026)/
 │   └── day 39 Mathematics for Data Science Part-2 (31.01.2026)/
