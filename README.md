@@ -46,7 +46,8 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │   └── day 57 Handling Missing Values (02.04.2026)/
 │
 ├── Machine Learning/
-│   └── day 58 Machine Learning Introduction (03.04.2026)/
+│   ├── day 58 Machine Learning Introduction (03.04.2026)/
+│   └── day 59 Simple Linear Regression Overview (04.04.2026)/
 │
 ├── Mathematics for Data Science/
 │   ├── day 38 Mathematics for Data Science Part-1 (29.01.2026)/
