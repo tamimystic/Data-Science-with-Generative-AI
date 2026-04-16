@@ -49,7 +49,8 @@ DATA-SCIENCE-WITH-GENERATIVE-AI/
 │   ├── day 58 Machine Learning Introduction (03.04.2026)/
 │   ├── day 59 Simple Linear Regression Overview (04.04.2026)/
 │   ├── day 60 Simple Linear Regression Indepth Math Intuition (09.04.2026)/
-│   └── day 61 Regression Metrics  MSE MAE and RMSE  R2 Score and Adjusted R2 Score (10.042026)
+│   ├── day 61 Regression Metrics  MSE MAE and RMSE  R2 Score and Adjusted R2 Score (10.042026)/
+│   └── day 62 Linear Regression Practical Implementation (13.04.2026)/
 │
 ├── Mathematics for Data Science/
 │   ├── day 38 Mathematics for Data Science Part-1 (29.01.2026)/
